@@ -1,0 +1,8 @@
+n = int(input())
+liczby = []
+
+for _ in range(n):
+    liczby.append(int(input()))
+
+for element in liczby:
+    print(element)
